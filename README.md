@@ -63,3 +63,9 @@ A prompt is the launch command of a new session, so it is run and not installed 
 `bash cmd-tools-ai-items.sh --clis` lists the AI CLIs of the settings.
 The same is on the dashboard: **Sources and AI CLIs** in the rail of the folder's page. The guide is
 `core/docs/ai-items-any-cli.md` in the workspace.
+
+## Languages
+
+The strings this plugin draws are in `i18n/en.json`, written from the sources by the core's extractor, and translated in `i18n/ar.json`, which the manifest's `translations` ships. On a dashboard drawn in Arabic the plugin's menus, pages and settings labels are in Arabic; an older dashboard shows the English text.
+
+After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-app npm run i18n` and add its translation to each catalog: `npm test` fails on a string that is not in the catalogs.
